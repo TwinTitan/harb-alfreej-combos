@@ -392,8 +392,8 @@ h2{text-shadow:0 2.5px 0 var(--ink)}
 .note.air{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 0;padding:8px 12px;border:3px solid var(--ink);border-radius:15px;background:linear-gradient(#ffd45a,#ff9a1f);color:#3a1a10;font:800 14px/1.3 Tajawal,Geeza Pro,sans-serif}.note.air svg{width:28px;height:28px;flex:none;border-radius:9px;background:#1c9be0;padding:2px}
 .sorts{grid-template-columns:repeat(5,1fr)}.sorts span{grid-column:1/-1}.sorts button{font-size:15px;min-height:40px}
 .plate.long{font-size:21px;padding:9px 50px 7px 12px;max-width:94%}
-#me .pip2{position:absolute;top:-7px;inset-inline-start:-6px;min-width:22px;height:22px;box-sizing:border-box;padding:0 5px;border-radius:11px;background:var(--foe);border:2.5px solid #fff;color:#fff;font:800 12px/17px Tajawal,Geeza Pro,sans-serif;z-index:6}
-.seg.two2{grid-template-columns:1fr 1fr}#me .pip2{font-style:normal}
+#me .pip2{position:absolute;top:-7px;inset-inline-start:-6px;z-index:6}
+.seg.two2{grid-template-columns:1fr 1fr}
 .langs{display:flex;align-items:center;gap:10px;margin:2px 0 8px;font:400 19px/1 var(--disp)}.langs .seg{flex:1;margin:0}
 /* English reads left to right */
 .en #app{direction:ltr}.en :is(.pr,.stop,#peek,.arenas){direction:ltr}.en .sayb{left:auto;right:64px}.en .box h3{font-size:28px;padding-inline:38px}.en .plate{font-size:21px}.en #cbody{font-size:.95em}.en .back svg{transform:scaleX(-1)}
@@ -467,7 +467,7 @@ h2{text-shadow:0 2.5px 0 var(--ink)}
 #rail button{border-radius:20px;padding:0 1px 7px;min-height:64px;letter-spacing:-.2px;font-size:15.5px;transition:transform .32s cubic-bezier(.2,2.2,.4,1);background:radial-gradient(120% 90% at 50% -30%,#ffffff8c 0 58%,#fff0 59%) 50% 3px/calc(100% - 10px) 72% no-repeat,var(--c,linear-gradient(#ffd95a,#ff9a1f));box-shadow:0 5px 0 var(--ink),inset 0 0 0 2px #ffffff90,inset 0 -6px 0 #0003,var(--cast)}
 #rail button:nth-child(1){--c:linear-gradient(#5fe9ff,#0f9fe8);background:radial-gradient(120% 90% at 50% -30%,#ffffff8c 0 58%,#fff0 59%) 50% 3px/calc(100% - 10px) 72% no-repeat,var(--c)}#rail button:nth-child(2){--c:linear-gradient(#ff86cc,#df1f86);background:radial-gradient(120% 90% at 50% -30%,#ffffff8c 0 58%,#fff0 59%) 50% 3px/calc(100% - 10px) 72% no-repeat,var(--c)}#rail button:nth-child(4){--c:linear-gradient(#b98aff,#6c2ee0);background:radial-gradient(120% 90% at 50% -30%,#ffffff8c 0 58%,#fff0 59%) 50% 3px/calc(100% - 10px) 72% no-repeat,var(--c)}
 #rail svg{width:50px;height:50px;margin-top:-19px;margin-bottom:-3px;filter:drop-shadow(0 3px 0 #24101c66)}
-#rail b{min-width:27px;height:27px;top:-11px;font-size:15px;line-height:21px;border-radius:14px;background:linear-gradient(#ff6a55,#e0200f);box-shadow:0 0 0 2px var(--ink),0 3px 5px #0006}
+
 #rail span{position:relative;-webkit-text-stroke:3.500px var(--ink);paint-order:stroke fill;text-shadow:0 2px 0 var(--ink)}
 /* the one button */
 .hoosha{gap:11px;margin-top:3px}
@@ -492,7 +492,7 @@ nav::before{content:"";position:absolute;inset:0 0 auto;height:7px;z-index:1;bac
 nav button{padding:13px 4px 9px;background:linear-gradient(#3f86f5,#1c4fc0 55%,#15409f);box-shadow:inset 0 0 0 1.5px #8fc0ff55;color:#fff;transition:transform .3s cubic-bezier(.2,2,.4,1);font-size:18px}
 nav button[aria-current=true]{background:linear-gradient(#fff08a,#ffc41f 45%,#ff9a12);color:var(--ink);box-shadow:inset 0 0 0 2px #fff6b8,inset 0 -5px 0 #e0730080}
 nav button svg{filter:drop-shadow(0 3px 0 #24101c55)}
-nav .pip{width:18px;height:18px;top:9px;border:2.5px solid #fff;background:linear-gradient(#ff6a55,#e0200f);box-shadow:0 0 0 2px var(--ink);animation:nod 1.6s infinite}
+
 /* arrival: from the sky down, from the hands up */
 .arrive #purse{animation:fromup .5s cubic-bezier(.2,1.3,.4,1) backwards}.arrive .logo{animation:stamp .6s .12s cubic-bezier(.2,1.5,.4,1) backwards}.arrive .arena{animation:pop .4s .3s cubic-bezier(.2,1.5,.4,1) backwards}
 .arrive #rail button{animation:fromlow .5s cubic-bezier(.2,1.4,.4,1) backwards}.arrive #rail button:nth-child(1){animation-delay:.22s}.arrive #rail button:nth-child(2){animation-delay:.28s}.arrive #rail button:nth-child(3){animation-delay:.34s}.arrive #rail button:nth-child(4){animation-delay:.4s}
@@ -652,7 +652,7 @@ nav button svg{width:42px;height:42px;margin:-4px 0 -2px;filter:none}nav button{
 .lo #rail svg,.lo .slot.ready svg{animation:none}
 @media (prefers-reduced-motion:reduce){#rail svg,.slot.ready svg{animation:none}}
 /* a dot always says what it is about: how many cards can grow, or that something free waits */
-nav .pip{top:9px;left:12%;width:auto;min-width:22px;height:22px;box-sizing:border-box;border:2.5px solid var(--ink);border-radius:11px;background:linear-gradient(#ff7a5a,#e01a1a);color:#fff;font:400 13px/20px var(--disp);text-align:center;padding:0 4px;-webkit-text-stroke:0;box-shadow:inset 0 0 0 1px #ffc0b0}#pipShop::before{content:"!"}
+nav .pip{top:7px;left:12%}#pipShop::before{content:"!"}
 @media (max-height:700px){nav button{padding-top:15px}nav button svg{width:34px;height:34px;margin:-3px 0 0}}
 /* the great button takes what the small ones leave, whoever of them is there */
 .hoosha .fight{flex:0 1 270px;min-width:0;white-space:nowrap}.hoosha .zoom2{flex:0 0 74px}@media (max-width:380px){.hoosha .zoom2{flex-basis:64px}}
@@ -688,7 +688,7 @@ nav .pip{top:9px;left:12%;width:auto;min-width:22px;height:22px;box-sizing:borde
 .under.up{--lit:#7fe58a;--deep:#1f9e3c;--badge:#23a344}.under.up>span::after{content:"";display:inline-block;margin-inline-start:2px;border:4px solid #0000;border-top:0;border-bottom:7px solid #fff}
 .under.full{--lit:#ffe27a;--deep:#ffb52e;--badge:#ffb52e;color:var(--ink)}.under.full>:is(span,b){text-shadow:none}
 /* a star he has earned waits on his page: the same red as the count on the button below */
-.starwon{position:absolute;z-index:3;top:-7px;left:-7px;width:27px;height:27px;box-sizing:border-box;display:grid;place-items:center;border:2.5px solid var(--ink);border-radius:50%;background:linear-gradient(#ff7a5a,#e01a1a);box-shadow:inset 0 0 0 1px #ffc0b0,0 2px 3px #0005}.starwon svg{width:18px;height:18px;display:block}
+.starwon{position:absolute;z-index:3;display:grid;place-items:center}.starwon svg{width:18px;height:18px;display:block}
 .shelf .when{margin:9px 0 0;min-height:18px;font:700 12px/14px Tajawal,Geeza Pro,sans-serif;color:#cfe0ff;text-align:center}
 .board .bhead+.shelf{padding-top:16px}
 .board~.shelf{margin:0 -4px}
@@ -725,10 +725,9 @@ nav .pip{top:9px;left:12%;width:auto;min-width:22px;height:22px;box-sizing:borde
 .free.room{border-style:solid;border-color:#7dff8a;background:#1a9a3466;transform:scale(1.05)}
 .tray .free{border-width:2px}.tray .free i{font-size:20px}
 .board .note.few{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 6px;margin:4px 4px 2px;padding:8px 10px;border-radius:12px;background:#5a240a;color:#fff;font:800 14px/1.35 Tajawal,Geeza Pro,sans-serif}.board .note.few b{color:#ffe27a}
-/* how many times he can rise: on the left corner of the picture; the energy keeps its place on the right */
-.ups{position:absolute;z-index:4;top:-10px;left:-6px;min-width:26px;height:26px;box-sizing:border-box;padding:0 5px;border:2.5px solid var(--ink);border-radius:13px;background:linear-gradient(#ff7a5a,#e01a1a);box-shadow:inset 0 0 0 1px #ffc0b0,0 2px 3px #0005;color:#fff;font:400 16px/23px var(--disp);text-align:center;pointer-events:none}
-/* a star that waits as well hangs under the number */
-.shelf>div:has(>.ups) .starwon{top:18px;left:-6px}
+/* how many times he can rise, and a star that waits: on the left corner of the picture, on one line with the energy on the right */
+.ups,.starwon{position:absolute;z-index:4;top:1px;left:-5px}
+.shelf>div:has(>.ups) .starwon{top:29px}
 /* how many are open */
 #tCards h2 .many{font:400 15px/1 var(--disp);color:#ffe27a}
 /* the locked ones: plainly greyed, still to be recognised; when a card is looked for they step back */
@@ -1040,6 +1039,13 @@ nav .pip{top:9px;left:12%;width:auto;min-width:22px;height:22px;box-sizing:borde
 .testing h4{margin:2px 0 0;font:400 17px/1.2 var(--disp);color:#a8600a}
 .testing .set{width:100%}.testing .set span{line-height:1.15}.testing .set small{display:block;font:800 13.5px/1.3 Tajawal,Geeza Pro,sans-serif;color:#6a4522;margin-top:3px}
 .tacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.tacts .btn{min-width:0;min-height:50px;margin:0;padding:6px 4px 4px;font-size:19px}
+/* ===== the one look of every notification: on the cards, the buttons below, the places of the home page and the player's own card.
+   Each file only says where its own one sits. It comes last, so nothing older changes it ===== */
+.ups,.starwon,nav .pip,#app #rail b,#app #me .pip2{box-sizing:border-box;width:auto;min-width:26px;height:26px;padding:0 5px;border:2.5px solid var(--ink);border-radius:13px;background:linear-gradient(#ff7a5a,#e01a1a);box-shadow:inset 0 0 0 1px #ffc0b0,0 2px 3px #0005;color:#fff;font:400 16px/23px var(--disp);text-align:center;text-shadow:none;letter-spacing:0;-webkit-text-stroke:0;pointer-events:none}
+.starwon{padding:0;line-height:0}
+/* those that call from the home page nod now and then, all alike */
+nav .pip,#app #rail b,#app #me .pip2{animation:nod 1.6s infinite}
+@media (prefers-reduced-motion:reduce){nav .pip,#app #rail b,#app #me .pip2{animation:none}}
 /* ===== ملفك and بطاقتك: one card on top, few numbers, his hero, the medals ===== */
 :is(.mep,.mine){background:linear-gradient(#fff3d2,#f7d79c)}:is(.mep,.mine) .phead{background:linear-gradient(#2a86dc,#17509c)}
 .mein{max-width:560px;margin:0 auto;box-sizing:border-box;display:grid;gap:16px;padding:16px max(16px,env(safe-area-inset-right,0px)) 30px max(16px,env(safe-area-inset-left,0px));color:var(--ink)}.mein>*{min-width:0}
